@@ -1,0 +1,41 @@
+{
+    "algorithm": "Random Forest Classifier",
+    "training_rows": 4230,
+    "testing_rows": 1058,
+    "threshold": 0.5,
+    "best_cv_average_precision": 0.47752683837335724,
+    "train_metrics": {
+        "Accuracy": 0.8789598108747045,
+        "Balanced Accuracy": 0.8435730997173285,
+        "Precision": 0.32448377581120946,
+        "Recall": 0.8029197080291971,
+        "F1-score": 0.46218487394957986,
+        "ROC-AUC": 0.939730281269143,
+        "Average Precision": 0.6477922508535715,
+        "Brier Score": 0.09764891890875485
+    },
+    "test_metrics": {
+        "Accuracy": 0.8591682419659735,
+        "Balanced Accuracy": 0.7398544266191325,
+        "Precision": 0.25153374233128833,
+        "Recall": 0.6029411764705882,
+        "F1-score": 0.354978354978355,
+        "ROC-AUC": 0.8432115270350564,
+        "Average Precision": 0.3113860842222679,
+        "Brier Score": 0.10562645725069014
+    },
+    "best_parameters": {
+        "model__n_estimators": 100,
+        "model__min_samples_split": 5,
+        "model__min_samples_leaf": 10,
+        "model__max_features": "sqrt",
+        "model__max_depth": 6,
+        "model__criterion": "log_loss"
+    },
+    "confusion_matrix": {
+        "TN": 868,
+        "FP": 122,
+        "FN": 27,
+        "TP": 41
+    }
+}
